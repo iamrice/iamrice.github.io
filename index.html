@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Tai-You Chen">
+  <title>Tai-You Chen | 陈泰佑</title>
+  <link rel="stylesheet" type="text/css" href="stylesheet.css">
+</head>
+<body>
+<div class="container">
+
+  <header>
+    <nav>
+      <a href="#research">Research</a>
+      <a href="#publications">Publications</a>
+      <a href="#ongoing">In Progress</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="name">Tai-You Chen <span class="cn">陈泰佑</span></div>
+    <div class="affil">Ph.D. in Computer Science, South China University of Technology (2026)</div>
+    <p>I work on <b>decentralized multi-agent cooperation and consensus for black-box and non-convex optimization</b>. My research designs distributed algorithms in which agents — from wireless sensors and electric vehicles to (increasingly) LLM-based agents — coordinate through limited local communication to solve problems that no single agent can see or solve alone. I am currently looking for postdoctoral opportunities in Europe.</p>
+    <div class="links">
+      <a href="https://scholar.google.com/citations?user=82b6BdcAAAAJ&hl=zh-CN" target="_blank">Google Scholar</a>
+      <a href="https://github.com/YOUR-GITHUB-USERNAME" target="_blank">GitHub</a>
+      <a href="mailto:taiyouchen22@gmail.com">Email</a>
+    </div>
+  </header>
+
+  <!-- ================= 研究思路 ================= -->
+  <section id="research">
+    <h2>Research Thread</h2>
+    <p style="text-align:center; max-width:640px; margin:0 auto 18px;">One macro question drives my work: <i>how should many agents that can only talk to their neighbors jointly optimize a problem they cannot even see in full?</i> Under this thread, I develop theory, algorithms, and applications — each branch feeding the others.</p>
+
+    <div class="thread">
+      <div class="root-box">Decentralized Multi-Agent Cooperation &amp; Consensus<br><span style="font-size:13px; font-weight:normal;">for black-box, non-convex, network-structured optimization</span></div>
+      <div class="thread-vline"></div>
+      <div class="thread-hline"></div>
+      <div class="branches">
+
+        <div class="branch">
+          <h3>① Core Theory &amp; Algorithms</h3>
+          <p>First theoretical proof of <b>consensus convergence</b> for distributed evolutionary algorithms; scalable gradient-free multi-agent optimization.</p>
+          <p><span class="tag">MASOIE</span> TEVC 2024 &nbsp;<span class="tag">CCSA-DES</span> TEVC 2025 &nbsp;<span class="tag">MACE-PBO</span> TSMC-S 2024</p>
+        </div>
+
+        <div class="branch">
+          <h3>② Wireless Sensing &amp; Multi-Target Tracking</h3>
+          <p>Distributed localization and data association from <b>bearing-only, bandwidth-limited</b> measurements — coordination under severe communication constraints.</p>
+          <p><span class="tag">INFOCOM</span> 2025 &nbsp;<span class="tag">JAS</span> 2025</p>
+        </div>
+
+        <div class="branch">
+          <h3>③ Energy Systems</h3>
+          <p>Decentralized energy management of EV fleets, explicitly modeling <b>charging/discharging game behaviors</b> to stabilize the grid.</p>
+          <p><span class="tag">GECCO</span> 2025</p>
+        </div>
+
+        <div class="branch">
+          <h3>④ Methodology Bridge</h3>
+          <p>A systematic survey of the <b>confluence of evolutionary computation and multi-agent systems</b> — where the field stands and where it can go.</p>
+          <p><span class="tag">JAS</span> 2025 (Survey)</p>
+        </div>
+
+        <div class="branch ongoing">
+          <h3>⑤ Ongoing: Multi-Agent LLM × Edge–Cloud</h3>
+          <p>Extending the same coordination theory to <b>multi-agent LLM systems on the edge–cloud continuum</b> — communication cost, convergence, and reliability at the LLM layer.</p>
+          <p><span class="tag">In progress</span></p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 论文 ================= -->
+  <section id="publications">
+    <h2>Publications</h2>
+    <p style="font-size:13.5px; color:#666;">* denotes equal/lead authorship. First-author series shown by branch; co-authored work listed below.</p>
+
+    <div class="pubgroup">
+      <h3>Core Theory &amp; Algorithms</h3>
+      <div class="pub">
+        <div class="t">Multi-Agent Swarm Optimization With Adaptive Internal and External Learning for Complex Consensus-Based Distributed Optimization</div>
+        <div class="a"><span class="me">Tai-You Chen</span>, Wei-Neng Chen*, Fang-Fang Wei, Xiao-Min Hu, Jun Zhang</div>
+        <div class="v">IEEE Transactions on Evolutionary Computation (TEVC), 2024 <span class="badge">JCR Q1, IF 11.7</span></div>
+      </div>
+      <div class="pub">
+        <div class="t">Multi-Agent Evolution Strategy With Cooperative and Cumulative Step Adaptation for Black-Box Distributed Optimization</div>
+        <div class="a"><span class="me">Tai-You Chen</span>, Wei-Neng Chen*, Jin-Kao Hao, Y. Wang, Jun Zhang</div>
+        <div class="v">IEEE Transactions on Evolutionary Computation (TEVC), 2025 <span class="badge">JCR Q1, IF 11.7</span></div>
+      </div>
+      <div class="pub">
+        <div class="t">A Multiagent Co-Evolutionary Algorithm With Penalty-Based Objective for Network-Based Distributed Optimization</div>
+        <div class="a"><span class="me">Tai-You Chen</span>, Wei-Neng Chen*, Xiao-Qi Guo, Yue-Jiao Gong, Jun Zhang</div>
+        <div class="v">IEEE Transactions on Systems, Man, and Cybernetics: Systems, 2024 <span class="badge">JCR Q1, IF 8.6</span></div>
+      </div>
+    </div>
+
+    <div class="pubgroup">
+      <h3>Wireless Sensing &amp; Multi-Target Tracking</h3>
+      <div class="pub">
+        <div class="t">Multi-Agent Swarm Optimization with Contribution-Based Cooperation for Distributed Multi-Target Localization and Data Association</div>
+        <div class="a"><span class="me">Tai-You Chen</span>, Xiao-Min Hu, Qi Lin, Wei-Neng Chen*</div>
+        <div class="v">IEEE/CAA Journal of Automatica Sinica, 2025 <span class="badge">JCR Q1, IF 19.2</span></div>
+      </div>
+      <div class="pub">
+        <div class="t">Decentralized Evolutionary Optimization for Multi-Target Tracking and Data Association with Bearing-only Measurements</div>
+        <div class="a"><span class="me">Tai-You Chen</span>, Wei-Neng Chen*, et al.</div>
+        <div class="v">IEEE INFOCOM 2025 <span class="badge">Oral</span></div>
+      </div>
+    </div>
+
+    <div class="pubgroup">
+      <h3>Energy Systems</h3>
+      <div class="pub">
+        <div class="t">Multi-Agent Swarm Optimization for Decentralized Energy Management Considering Game Behaviors of Electric Vehicles</div>
+        <div class="a"><span class="me">Tai-You Chen</span>, Fang-Fang Wei, Wei-Neng Chen*</div>
+        <div class="v">GECCO 2025 <span class="badge">Oral</span></div>
+      </div>
+    </div>
+
+    <div class="pubgroup">
+      <h3>Methodology Bridge</h3>
+      <div class="pub">
+        <div class="t">The Confluence of Evolutionary Computation and Multi-Agent Systems: A Survey</div>
+        <div class="a"><span class="me">Tai-You Chen</span>, Wei-Neng Chen*, et al.</div>
+        <div class="v">IEEE/CAA Journal of Automatica Sinica, 2025 <span class="badge">JCR Q1, IF 19.2</span></div>
+      </div>
+    </div>
+
+    <div class="pubgroup">
+      <h3>Co-authored</h3>
+      <div class="pub">
+        <div class="t">Differential Privacy-Preserving Multi-Agent Swarm Optimization for Consensus-Based Distributed Optimization</div>
+        <div class="a">J.-Y. Huang, F.-F. Wei, <span class="me">Tai-You Chen</span>, W.-N. Chen</div>
+        <div class="v">ICONIP 2025</div>
+      </div>
+      <div class="pub">
+        <div class="t">A Nash-Based Evolutionary Algorithm for Dynamic Optimization in Multi-target UAV Tracking</div>
+        <div class="a">R. Zhu, <span class="me">Tai-You Chen</span>, W.-N. Chen</div>
+        <div class="v">IEEE SMC 2023</div>
+      </div>
+      <div class="pub">
+        <div class="t">A Constrained Sampling Assisted Differential Evolution for Expensive Optimization</div>
+        <div class="a">F.-F. Wei, <span class="me">Tai-You Chen</span>, X.-L. Shi, W.-N. Chen*</div>
+        <div class="v">ICACI 2023</div>
+      </div>
+      <div class="pub">
+        <div class="t">EARL-light: An Evolutionary Algorithm-Assisted Reinforcement Learning for Traffic Signal Control</div>
+        <div class="a">J.-Y. Chen, F.-F. Wei, <span class="me">Tai-You Chen</span>, X.-M. Hu, S.-W. Jeon, Y. Wang, W.-N. Chen*</div>
+        <div class="v">IEEE SMC 2024</div>
+      </div>
+      <div class="pub">
+        <div class="t">An Improved Evolutionary Reinforcement Learning Algorithm for UAV Online Target Tracking</div>
+        <div class="a">B.-J. Yu, F.-F. Wei, <span class="me">Tai-You Chen</span>, W.-N. Chen*</div>
+        <div class="v">GECCO Companion 2024</div>
+      </div>
+      <div class="pub">
+        <div class="t">A Distributed RBF-Assisted Differential Evolution for Distributed Expensive Constrained Optimization</div>
+        <div class="a">F.-F. Wei, X.-Q. Guo, W.-J. Qiu, <span class="me">Tai-You Chen</span>, W.-N. Chen*</div>
+        <div class="v">DAI 2022</div>
+      </div>
+    </div>
+
+    <p style="font-size:13.5px; color:#555; margin-top:8px;">
+      <b>Textbook:</b> W.-N. Chen, F.-F. Wei, W.-J. Qiu, M.-C. Geng, <span class="me">T.-Y. Chen</span>, X.-L. Shi, Y.-T. Liu, G. Y., <i>Parallel &amp; Distributed Evolutionary Computation</i>, China Machine Press, 2025 (ISBN 978-7-111-78430-2).
+    </p>
+    <p style="font-size:13.5px; color:#555;"><b>Patent:</b> W.-N. Chen, T.-Y. Chen, Y.-J. Gong, “A distributed sensor target positioning method, device and storage medium,” CN115955656B, 2025.</p>
+  </section>
+
+  <!-- ================= 进行中 ================= -->
+  <section id="ongoing">
+    <h2>In Progress</h2>
+    <p>This site will grow with my work. Coming next: <b>multi-agent LLM systems for the edge–cloud continuum</b> — bringing consensus-based coordination theory to distributed LLM agents. I will also share code, datasets, talks, and open tools here as they become available.</p>
+  </section>
+
+  <!-- ================= 联系方式 ================= -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:taiyouchen22@gmail.com">taiyouchen22@gmail.com</a></p>
+    <p>Google Scholar: <a href="https://scholar.google.com/citations?user=82b6BdcAAAAJ&hl=zh-CN" target="_blank">profile</a></p>
+    <p>GitHub: <a href="https://github.com/YOUR-GITHUB-USERNAME" target="_blank">@YOUR-GITHUB-USERNAME</a> (to be updated)</p>
+  </section>
+
+  <footer>
+    © 2026 Tai-You Chen · Last updated August 2026
+  </footer>
+
+</div>
+</body>
+</html>
