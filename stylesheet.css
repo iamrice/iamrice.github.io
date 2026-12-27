@@ -18,7 +18,7 @@ a:hover { text-decoration: underline; }
 
 /* 页首 */
 header { border-bottom: 1px solid #e5e5e5; padding-bottom: 18px; margin-bottom: 22px; }
-nav a { margin-right: 18px; font-size: 15px; }
+nav a { margin-right: 18px; font-size: 15px; white-space: nowrap; }
 .name {
   font-size: 34px;
   font-weight: bold;
@@ -29,6 +29,60 @@ nav a { margin-right: 18px; font-size: 15px; }
 .affil { color: #555; font-size: 15px; margin: 6px 0 8px; }
 .links { font-size: 14px; color: #0b5e8a; }
 .links a { margin-right: 14px; }
+
+/* CEC 2027 announcement */
+.cec-callout {
+  margin-top: 18px;
+  padding: 14px 18px 15px;
+  border: 1px solid #cfdee8;
+  border-left: 4px solid #0b5e8a;
+  border-radius: 4px;
+  background: #f7fafc;
+  text-align: left;
+}
+.cec-callout__label {
+  margin: 0 0 4px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 11.5px;
+  font-weight: bold;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  color: #0b5e8a;
+}
+.cec-callout__text { margin: 0 0 7px; font-size: 14px; color: #444; }
+.cec-callout__links { display: grid; gap: 4px; margin: 0 0 9px; }
+.cec-callout__links a {
+  font-size: 14px;
+  font-weight: bold;
+  line-height: 1.45;
+  color: #0b5e8a;
+  text-decoration: none;
+}
+.cec-callout__links a span {
+  display: inline-block;
+  min-width: 83px;
+  margin-right: 6px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 10.5px;
+  letter-spacing: .045em;
+  text-transform: uppercase;
+  color: #666;
+}
+.cec-callout__links a b { font-weight: normal; }
+.cec-callout__links a:hover { text-decoration: underline; }
+.cec-callout__hub {
+  display: inline-block;
+  margin-top: 1px;
+  padding: 5px 10px;
+  border-radius: 3px;
+  background: #0b5e8a;
+  color: #fff;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 12px;
+  font-weight: bold;
+  text-decoration: none;
+}
+.cec-callout__hub:hover { background: #084a6d; text-decoration: none; }
 
 /* 区块 */
 section { margin-bottom: 34px; }
