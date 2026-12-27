@@ -1514,7 +1514,7 @@ a {
 
 .organizer {
   display: flex;
-  min-height: 260px;
+  min-height: 220px;
   flex-direction: column;
   padding: clamp(24px, 2.9vw, 34px);
   border: 1px solid var(--line);
